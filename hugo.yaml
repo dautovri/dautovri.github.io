@@ -27,7 +27,7 @@ params:
   TocOpen: false
   ShowShareButtons: false
   ShowRssButtonInSectionTermList: true
-  mainSections: [research, posts]
+  mainSections: [posts]
 
   profileMode:
     enabled: true
@@ -40,8 +40,6 @@ params:
     buttons:
       - name: Disclosures
         url: /disclosures/
-      - name: Research
-        url: /research/
       - name: Blog
         url: /posts/
       - name: About
@@ -70,10 +68,6 @@ menu:
       name: Disclosures
       url: /disclosures/
       weight: 10
-    - identifier: research
-      name: Research
-      url: /research/
-      weight: 20
     - identifier: posts
       name: Blog
       url: /posts/
