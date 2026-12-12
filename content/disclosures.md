@@ -22,11 +22,3 @@ Credited by Apple for eight vulnerabilities across iOS, iPadOS, macOS, tvOS, vis
 | <span class="cve">CVE-2026-112525</span> | Kernel | Out-of-bounds read (CWE-125) | <span class="sev sev-high">High 7.1</span> | macOS Golden Gate 27.2, Sequoia 15.8.2, Tahoe 26.7.2 | [CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-112525) |
 | <span class="cve">CVE-2026-43739</span> | Kernel | Out-of-bounds write (CWE-787) | <span class="sev sev-medium">Medium 5.5</span> | iOS, iPadOS, macOS, tvOS, visionOS & watchOS 26.6 | [CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-43739) |
 | <span class="cve">CVE-2026-43816</span> | Kernel | Out-of-bounds write (CWE-787) | <span class="sev sev-medium">Medium 5.5</span> | iOS, iPadOS, macOS, tvOS, visionOS & watchOS 26.6 | [CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-43816) |
-
-## Disclosure policy
-
-- I report to the vendor's security team and follow coordinated disclosure.
-- I publish details only after a fix is released and the advisory is public.
-- I only test systems I am authorised to test, and I do not retain any user data I come across.
-
-To report an issue in one of my own projects, email [dautovri@outlook.com](mailto:dautovri@outlook.com).
