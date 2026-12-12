@@ -1,0 +1,27 @@
+/* Disclosures table: monospace IDs, coloured severity and status pills. */
+/* Tables scroll inside themselves when wider than the column, never the page. */
+.post-content table { display: block; max-width: 100%; overflow-x: auto; font-size: 0.9rem; }
+.post-content table th { white-space: nowrap; }
+.cve { font-family: ui-monospace, "SF Mono", Menlo, monospace; white-space: nowrap; }
+
+.sev, .status {
+  display: inline-block;
+  padding: 0.1em 0.55em;
+  border-radius: 999px;
+  font-size: 0.8em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.sev-critical { background: #fde2e1; color: #8a1c14; }
+.sev-high     { background: #feeadb; color: #8a3a0a; }
+.sev-medium   { background: #fdf3cf; color: #6b5200; }
+.sev-low      { background: #e3f1e5; color: #1f5a2c; }
+.status.fixed   { background: #e3f1e5; color: #1f5a2c; }
+.status.pending { background: #e6ecf7; color: #23406f; }
+
+[data-theme="dark"] .sev-critical { background: #4a1714; color: #ffb4ab; }
+[data-theme="dark"] .sev-high     { background: #4a2810; color: #ffc59a; }
+[data-theme="dark"] .sev-medium   { background: #43370b; color: #f3d98a; }
+[data-theme="dark"] .sev-low,
+[data-theme="dark"] .status.fixed { background: #183a22; color: #a6dcb1; }
+[data-theme="dark"] .status.pending { background: #1c2c48; color: #a9c2ee; }
