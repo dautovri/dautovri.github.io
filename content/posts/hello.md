@@ -1,8 +1,7 @@
 ---
 title: "A home for my hobby security research"
 date: 2026-12-11
-description: "Why this site exists and what will be on it."
-tags: [meta]
+description: "Why this site exists: a home for the Apple vulnerabilities I have found and reported as a hobby, and the write-ups behind them."
 aliases: [/blog/hello/]
 summary: "Starting a place to collect my vulnerability disclosures and the write-ups behind them."
 ---

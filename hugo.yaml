@@ -4,6 +4,7 @@ title: Ruslan Dautov
 theme: PaperMod
 
 enableRobotsTXT: true
+disableKinds: [taxonomy, term] # no tag or category pages
 buildDrafts: false
 pagination:
   pagerSize: 10

@@ -25,3 +25,22 @@
 [data-theme="dark"] .sev-low,
 [data-theme="dark"] .status.fixed { background: #183a22; color: #a6dcb1; }
 [data-theme="dark"] .status.pending { background: #1c2c48; color: #a9c2ee; }
+
+/* Phones: the disclosures table becomes one card per CVE, so nothing is hidden off-screen. */
+@media (max-width: 640px) {
+  .post-content table:has(.cve) { overflow-x: visible; }
+  .post-content table:has(.cve) thead { display: none; }
+  .post-content table:has(.cve) tbody,
+  .post-content table:has(.cve) tr { display: block; }
+  .post-content table:has(.cve) tr { border: 1px solid var(--border); border-radius: 8px; padding: 0.6rem 0.8rem; margin-bottom: 0.8rem; }
+  .post-content table:has(.cve) td { display: grid; grid-template-columns: 6.2em 1fr; align-items: baseline; border: 0 !important; padding: 0.15rem 0; }
+  .post-content table:has(.cve) td:nth-child(1) { display: block; }
+  .post-content table:has(.cve) td > * { justify-self: start; }
+  .post-content table:has(.cve) td::before { color: var(--secondary); font-size: 0.85em; }
+  .post-content table:has(.cve) td:nth-child(1) { font-weight: 600; font-size: 1.05em; }
+  .post-content table:has(.cve) td:nth-child(2)::before { content: "Component"; }
+  .post-content table:has(.cve) td:nth-child(3)::before { content: "Type"; }
+  .post-content table:has(.cve) td:nth-child(4)::before { content: "Severity"; }
+  .post-content table:has(.cve) td:nth-child(5)::before { content: "Fixed in"; }
+  .post-content table:has(.cve) td:nth-child(6)::before { content: "Record"; }
+}
