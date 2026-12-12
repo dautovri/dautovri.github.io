@@ -3,6 +3,7 @@ title: "A home for my hobby security research"
 date: 2026-12-11
 description: "Why this site exists and what will be on it."
 tags: [meta]
+aliases: [/blog/hello/]
 summary: "Starting a place to collect my vulnerability disclosures and the write-ups behind them."
 ---
 
