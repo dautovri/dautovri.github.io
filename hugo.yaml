@@ -41,6 +41,8 @@ params:
     buttons:
       - name: Disclosures
         url: /disclosures/
+      - name: Apps
+        url: /apps/
       - name: Blog
         url: /posts/
       - name: About
@@ -69,6 +71,10 @@ menu:
       name: Disclosures
       url: /disclosures/
       weight: 10
+    - identifier: apps
+      name: Apps
+      url: /apps/
+      weight: 20
     - identifier: posts
       name: Blog
       url: /posts/
