@@ -33,7 +33,7 @@ params:
   profileMode:
     enabled: true
     title: Ruslan Dautov
-    subtitle: "Site reliability engineer in Berlin. I hunt for bugs in Apple platforms as a hobby: eight CVEs credited in 2026 — see Disclosures."
+    subtitle: "Site reliability engineer in Berlin. I hunt for bugs in Apple platforms as a hobby: eight CVEs credited in 2026 — see Disclosures. I also make [apps for iPhone, iPad, Mac and Apple TV](https://apps.dautov.dev/)."
     imageUrl: /images/profile.jpg
     imageWidth: 140
     imageHeight: 140
